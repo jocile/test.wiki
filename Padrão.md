@@ -13,14 +13,17 @@ Padrão AAA
 * Se uma classe A depende de uma instância da classe B, não tem como testar a classe A isoladamente. Na verdade nem seria um teste unitário.
 * A inversão de controle ajuda na testabilidade, e garante o isolamento da unidade a ser testada.
 
-Independência / isolamento  
+## Independência / isolamento
+
 * Um teste não pode depender de outros testes, nem da ordem de execução
 
-Cenário único  
+## Cenário único
+
 * O teste deve ter uma lógica simples, linear
 * O teste deve testar apenas um cenário
 * Não use condicionais e loops
 
-Previsibilidade  
+## Previsibilidade
+
 * O resultado de um teste deve ser sempre o mesmo para os mesmos dados
 * Não faça o resultado depender de coisas que variam, tais como timestamp atual e valores aleatórios.
