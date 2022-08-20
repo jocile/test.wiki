@@ -1,5 +1,11 @@
 Annotations usadas nas classes de teste
 
+JUnit | Contexto
+-- | --
+@Test | identifica um método de teste usando a biblioteca JUnit jupiter
+
+***
+
 @SpringBootTest | Carrega o contexto da aplicação (teste de integração)
 -- | --
 @SpringBootTest@AutoConfigureMockMvc | Carrega o contexto da aplicação (teste de integração & web)Trata as requisições sem subir o servidor
